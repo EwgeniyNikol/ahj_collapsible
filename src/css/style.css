@@ -61,3 +61,214 @@ h1 {
     color: #555;
     line-height: 1.6;
 }
+
+/* Callback Chat */
+.chat-container {
+    position: relative;
+    display: inline-block;
+    margin-left: 20px;
+    vertical-align: top;
+}
+
+.chat-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: opacity 100ms linear, transform 100ms linear;
+}
+
+.chat-btn:hover {
+    background-color: #c0392b;
+    transform: scale(1.05);
+}
+
+.chat-btn.hidden {
+    opacity: 0;
+    pointer-events: none;
+    transform: scale(0.5);
+}
+
+.chat-form {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 300px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(10px);
+    pointer-events: none;
+    transition: opacity 100ms linear, transform 100ms linear;
+}
+
+.chat-form.visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.chat-form-header {
+    background-color: #e74c3c;
+    color: white;
+    padding: 12px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+}
+
+.chat-close-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+}
+
+.chat-close-btn:hover {
+    opacity: 0.8;
+}
+
+.chat-textarea {
+    width: 100%;
+    height: 120px;
+    border: 1px solid #ddd;
+    border-radius: 0;
+    padding: 12px 16px;
+    font-size: 14px;
+    resize: none;
+    outline: none;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.chat-textarea:focus {
+    border-color: #e74c3c;
+}
+
+.chat-submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.chat-submit-btn:hover {
+    background-color: #c0392b;
+}
+
+/* Liker */
+.bottom-widgets {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.liker-container {
+    position: relative;
+    display: inline-block;
+}
+
+.liker-btn {
+    padding: 10px 24px;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.liker-btn:hover {
+    background-color: #c0392b;
+}
+
+.liker-heart-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.liker-counter {
+    font-weight: bold;
+    margin-left: 4px;
+}
+
+.liker-animation-layer {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    pointer-events: none;
+}
+
+.liker-flying-heart {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    animation: liker-fly 500ms ease-out forwards;
+}
+
+.liker-flying-heart.traj-1 {
+    animation-name: liker-fly-1;
+}
+
+.liker-flying-heart.traj-2 {
+    animation-name: liker-fly-2;
+}
+
+.liker-flying-heart.traj-3 {
+    animation-name: liker-fly-3;
+}
+
+.liker-flying-heart.traj-4 {
+    animation-name: liker-fly-4;
+}
+
+@keyframes liker-fly-1 {
+    0% { opacity: 1; transform: translateY(0) translateX(0) scale(1); }
+    25% { transform: translateY(-50px) translateX(-50px) scale(1.2); }
+    50% { transform: translateY(-100px) translateX(0) scale(1); }
+    75% { transform: translateY(-150px) translateX(50px) scale(0.8); }
+    100% { opacity: 0; transform: translateY(-200px) translateX(0) scale(0.5); }
+}
+
+@keyframes liker-fly-2 {
+    0% { opacity: 1; transform: translateY(0) translateX(0) scale(1); }
+    25% { transform: translateY(-50px) translateX(0) scale(1.2); }
+    50% { transform: translateY(-100px) translateX(50px) scale(1); }
+    75% { transform: translateY(-150px) translateX(-50px) scale(0.8); }
+    100% { opacity: 0; transform: translateY(-200px) translateX(0) scale(0.5); }
+}
+
+@keyframes liker-fly-3 {
+    0% { opacity: 1; transform: translateY(0) translateX(0) scale(1); }
+    25% { transform: translateY(-50px) translateX(0) scale(1.2); }
+    50% { transform: translateY(-100px) translateX(-50px) scale(1); }
+    75% { transform: translateY(-150px) translateX(50px) scale(0.8); }
+    100% { opacity: 0; transform: translateY(-200px) translateX(0) scale(0.5); }
+}
+
+@keyframes liker-fly-4 {
+    0% { opacity: 1; transform: translateY(0) translateX(0) scale(1); }
+    25% { transform: translateY(-50px) translateX(50px) scale(1.2); }
+    50% { transform: translateY(-100px) translateX(0) scale(1); }
+    75% { transform: translateY(-150px) translateX(-50px) scale(0.8); }
+    100% { opacity: 0; transform: translateY(-200px) translateX(0) scale(0.5); }
+}

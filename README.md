@@ -1,8 +1,15 @@
+
 [![Deploy to GitHub Pages](https://github.com/EwgeniyNikol/ahj_collapsible/actions/workflows/deploy.yml/badge.svg)](https://github.com/EwgeniyNikol/ahj_collapsible/actions/workflows/deploy.yml)
+
+
 
 ## Описание
 
-Виджет позволяет скрывать и раскрывать содержимое контейнера по нажатию кнопки.
+Три виджета на чистом JavaScript:
+
+1. **Collapse** — сворачиваемый/разворачиваемый контейнер
+2. **Callback Chat** — форма обратной связи с анимацией появления
+3. **Liker** — кнопка лайка с анимацией улетающих сердечек и счётчиком
 
 ## Демо
 
